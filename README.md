@@ -1,6 +1,6 @@
 # portfolio
 
-Tamaya's links page
+tamaya's links page
 
 https://kuroppe1819.com/
 
